@@ -1,0 +1,211 @@
+{
+  "as_of": "2026-04-28T16:17:12.287633+00:00",
+  "source_label": "live_market_scraper",
+  "nse": {
+    "type": "nse_api",
+    "indices": [
+      {
+        "name": "NIFTY 50",
+        "last": 23995.7,
+        "change_pct": -0.4,
+        "updated": "28-Apr-2026 16:00:00"
+      },
+      {
+        "name": "NIFTY Bank",
+        "last": 55400.35,
+        "change_pct": -1.54,
+        "updated": "28-Apr-2026 16:00:00"
+      }
+    ],
+    "ok": true
+  },
+  "rss_headlines": [
+    {
+      "type": "rss",
+      "source": "Livemint · Markets",
+      "title": "Gold, silver rates today: Comex gold drops $125/oz, silver falls $3/oz as crude rally fuels inflation fears",
+      "link": "https://www.livemint.com/market/commodities/gold-silver-rates-today-comex-gold-drops-125-oz-silver-falls-3-oz-as-crude-rally-fuels-inflation-fears-11777386729715.html",
+      "scraped_at": "2026-04-28T16:17:02.575810+00:00"
+    },
+    {
+      "type": "rss",
+      "source": "Livemint · Markets",
+      "title": "Nvidia shares rebound over 24% in April, hit record highs on AI optimism ahead of earnings",
+      "link": "https://www.livemint.com/market/stock-market-news/nvidia-shares-rebound-over-24-in-april-hit-record-highs-on-ai-optimism-ahead-of-earnings-11777384476964.html",
+      "scraped_at": "2026-04-28T16:17:02.575810+00:00"
+    },
+    {
+      "type": "rss",
+      "source": "Livemint · Markets",
+      "title": "Wall Street: S&P 500, Nasdaq drop on concerns over artificial intelligence boom",
+      "link": "https://www.livemint.com/market/stock-market-news/wall-street-s-p-500-nasdaq-drop-on-concerns-over-artificial-intelligence-boom-11777383950019.html",
+      "scraped_at": "2026-04-28T16:17:02.575810+00:00"
+    },
+    {
+      "type": "rss",
+      "source": "Economic Times · Markets",
+      "title": "Airtel eyes $2 billion London IPO of mobile money unit",
+      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/airtel-eyes-2-billion-london-ipo-of-mobile-money-unit/articleshow/130584234.cms",
+      "scraped_at": "2026-04-28T16:17:03.771068+00:00"
+    },
+    {
+      "type": "rss",
+      "source": "Economic Times · Markets",
+      "title": "Market Trading Guide: Buy Piramal Finance, JBM Auto & 4 more stocks on Wednesday for gains up to 20%",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-buy-piramal-finance-jbm-auto-amp-4-more-stocks-on-wednesday-for-gains-up-to-20/slideshow/130584375.cms",
+      "scraped_at": "2026-04-28T16:17:03.771068+00:00"
+    },
+    {
+      "type": "rss",
+      "source": "Economic Times · Markets",
+      "title": "Bandhan Bank Q4 profit surges as asset quality improves and NPAs fall",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/earnings/bandhan-bank-q4-profit-surges-as-asset-quality-improves-and-npas-fall/articleshow/130584041.cms",
+      "scraped_at": "2026-04-28T16:17:03.771068+00:00"
+    },
+    {
+      "type": "rss",
+      "source": "Economic Times · Stocks",
+      "title": "Ahead of Market: 10 things that will decide stock market action on Wednesday",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/ahead-of-market-10-things-that-will-decide-stock-market-action-on-wednesday/articleshow/130584992.cms",
+      "scraped_at": "2026-04-28T16:17:03.838268+00:00"
+    },
+    {
+      "type": "rss",
+      "source": "Economic Times · Stocks",
+      "title": "Market Trading Guide: Buy Piramal Finance, JBM Auto & 4 more stocks on Wednesday for gains up to 20%",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-buy-piramal-finance-jbm-auto-amp-4-more-stocks-on-wednesday-for-gains-up-to-20/slideshow/130584375.cms",
+      "scraped_at": "2026-04-28T16:17:03.838268+00:00"
+    },
+    {
+      "type": "rss",
+      "source": "Economic Times · Stocks",
+      "title": "Bandhan Bank Q4 profit surges as asset quality improves and NPAs fall",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/earnings/bandhan-bank-q4-profit-surges-as-asset-quality-improves-and-npas-fall/articleshow/130584041.cms",
+      "scraped_at": "2026-04-28T16:17:03.838268+00:00"
+    },
+    {
+      "type": "rss",
+      "source": "Moneycontrol · Business",
+      "title": "ICICI Prudential Life Insurance to focus on growing absolute VNB amid slump in FY24",
+      "link": "https://www.moneycontrol.com/news/business/icici-prudential-life-insurance-to-focusgrowing-absolute-vnb-amid-slumpfy24_17532041.html",
+      "scraped_at": "2026-04-28T16:17:05.097471+00:00"
+    },
+    {
+      "type": "rss",
+      "source": "Moneycontrol · Business",
+      "title": "Tata Elxsi Q4 net profit, revenue decline QoQ; firm declares dividend of Rs 70 per share",
+      "link": "https://www.moneycontrol.com/news/business/tata-elxsi-q4-net-profit-revenue-decline-qoq-firm-declares-dividendrs-70-per-share_17532061.html",
+      "scraped_at": "2026-04-28T16:17:05.097471+00:00"
+    },
+    {
+      "type": "rss",
+      "source": "Moneycontrol · Business",
+      "title": "ICICI Pru Life Q4 net profit falls 26% to Rs 174 cr, insurer announces dividend",
+      "link": "https://www.moneycontrol.com/news/business/icici-pru-life-q4-net-profit-falls-26-to-rs-174-cr-insurer-announces-dividend_17532101.html",
+      "scraped_at": "2026-04-28T16:17:05.097471+00:00"
+    },
+    {
+      "type": "rss",
+      "source": "Investing.com India · Indices",
+      "title": "TCS Trade Played Out Perfectly, What’s Next + Reliance & Maruti Trading Gameplan",
+      "link": "https://in.investing.com/analysis/tcs-trade-played-out-perfectly-whats-next--reliance--maruti-trading-gameplan-200636525",
+      "scraped_at": "2026-04-28T16:17:07.239331+00:00"
+    },
+    {
+      "type": "rss",
+      "source": "Investing.com India · Indices",
+      "title": "HDFC Bank Playbook: Breakdown, Breakout, or More Frustration?",
+      "link": "https://in.investing.com/analysis/hdfc-bank-playbook-breakdown-breakout-or-more-frustration-200636344",
+      "scraped_at": "2026-04-28T16:17:07.239331+00:00"
+    },
+    {
+      "type": "rss",
+      "source": "Investing.com India · Indices",
+      "title": "TCS Trading Strategy | HDFC Bank and Kotak Mahindra Bank",
+      "link": "https://in.investing.com/analysis/tcs-trading-strategy--hdfc-bank-and-kotak-mahindra-bank-200636168",
+      "scraped_at": "2026-04-28T16:17:07.239331+00:00"
+    },
+    {
+      "type": "rss",
+      "source": "Investing.com · Popular",
+      "title": "Trump mulls Iran proposal; earnings parade in focus - what’s moving markets",
+      "link": "https://in.investing.com/news/economy-news/trump-mulls-iran-proposal-earnings-parade-in-focus--whats-moving-markets-5361615",
+      "scraped_at": "2026-04-28T16:17:07.516955+00:00"
+    },
+    {
+      "type": "rss",
+      "source": "Investing.com · Popular",
+      "title": "Bitcoin retreats to $76.3k as oil surge weighs; central bank decisions in focus",
+      "link": "https://in.investing.com/news/cryptocurrency-news/bitcoin-dips-below-77k-as-oil-surge-weighs-central-bank-decisions-in-focus-5361534",
+      "scraped_at": "2026-04-28T16:17:07.516955+00:00"
+    },
+    {
+      "type": "rss",
+      "source": "Investing.com · Popular",
+      "title": "1,278% Profit Growth: Chemical Stock Hits 5% Upper Circuit After Strong Q4 Results",
+      "link": "https://in.investing.com/news/stock-market-news/1278-profit-growth-chemical-stock-hits-5-upper-circuit-after-strong-q4-results-5361617",
+      "scraped_at": "2026-04-28T16:17:07.516955+00:00"
+    },
+    {
+      "type": "rss",
+      "source": "CNBC · Markets",
+      "title": "United Arab Emirates to leave OPEC May 1, energy chief says still committed to oil price stability",
+      "link": "https://www.cnbc.com/2026/04/28/uae-opec-oil-iran.html",
+      "scraped_at": "2026-04-28T16:17:09.743526+00:00"
+    },
+    {
+      "type": "rss",
+      "source": "CNBC · Markets",
+      "title": "Jamie Dimon warns of 'some kind of bond crisis' ahead as global debt risks build",
+      "link": "https://www.cnbc.com/2026/04/28/jamie-dimon-bond-crisis-global-debt-risks.html",
+      "scraped_at": "2026-04-28T16:17:09.743526+00:00"
+    },
+    {
+      "type": "rss",
+      "source": "CNBC · Markets",
+      "title": "ABC faces renewed Trump backlash as Kimmel says comments 'not, by any stretch' call for violence",
+      "link": "https://www.cnbc.com/2026/04/28/trump-jimmy-kimmel-monologue-disney-abc.html",
+      "scraped_at": "2026-04-28T16:17:09.743526+00:00"
+    }
+  ],
+  "page_meta": [
+    {
+      "type": "meta",
+      "source": "Groww · Markets (meta)",
+      "url": "https://groww.in/markets",
+      "title": "Share Market Live Today - Stock Market News Updates",
+      "snippet": "Stock/Share Market Live Updates: Get all the latest share market news on NSE, BSE, Nifty, Sensex, FII DII Activity, Top Gainers, Top Losers, Most Bought & More.",
+      "ok": true,
+      "scraped_at": "2026-04-28T16:17:10.822807+00:00"
+    },
+    {
+      "type": "meta",
+      "source": "INDmoney · Stocks (meta)",
+      "url": "https://www.indmoney.com/stocks",
+      "title": "HTTP 403",
+      "snippet": "Page not reachable or blocked (403/404).",
+      "ok": false,
+      "scraped_at": "2026-04-28T16:17:11.224970+00:00"
+    },
+    {
+      "type": "meta",
+      "source": "Business Standard · Markets (meta)",
+      "url": "https://www.business-standard.com/markets",
+      "title": "HTTP 403",
+      "snippet": "Page not reachable or blocked (403/404).",
+      "ok": false,
+      "scraped_at": "2026-04-28T16:17:11.768435+00:00"
+    },
+    {
+      "type": "meta",
+      "source": "NSE India · Home (meta)",
+      "url": "https://www.nseindia.com/",
+      "title": "HTTP 403",
+      "snippet": "Page not reachable or blocked (403/404).",
+      "ok": false,
+      "scraped_at": "2026-04-28T16:17:12.188047+00:00"
+    }
+  ],
+  "disclaimer": "Educational aggregation. RSS feeds and public NSE APIs only; meta snippets are best-effort. Respect site terms; not for trading.",
+  "cached_at": "2026-04-28T16:17:12.293633+00:00"
+}
