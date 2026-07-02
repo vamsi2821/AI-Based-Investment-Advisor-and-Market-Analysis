@@ -99,20 +99,7 @@ http://127.0.0.1:5000
 2. Analyzes market trends and stock performance.
 3. Uses AI-based logic to evaluate investment opportunities.
 4. Provides investment suggestions based on market conditions.
-5. Displays results through an interactive web interface.
-
----
-
-## 📸 Screenshots
-
-Add screenshots of your application here.
-
-Example:
-
-- Home Page
-- Market Dashboard
-- Investment Recommendation
-- Stock Analysis Page
+5. Displays results through an interactive web interface
 
 ---
 
