@@ -2,9 +2,11 @@
 
 An AI-powered web application that helps users make informed investment decisions by analyzing Indian stock market data, providing market insights, and generating personalized investment recommendations.
 
+---
+
 ## 🚀 Features
 
-- 📊 Real-time Indian stock market data
+- 📊 Real-time Indian stock market data analysis
 - 🤖 AI-based investment recommendations
 - 📈 Market trend analysis
 - 💹 Stock performance visualization
@@ -13,14 +15,32 @@ An AI-powered web application that helps users make informed investment decision
 - 📱 Responsive design
 - ⚡ Fast and interactive dashboard
 
+---
+
 ## 🛠️ Tech Stack
 
-- **Frontend:** HTML, CSS, JavaScript
-- **Backend:** Python, Flask
-- **Data Analysis:** Pandas, NumPy
-- **Data Visualization:** Matplotlib
-- **Market Data:** Indian Stock Market APIs / Web Scraping
-- **Machine Learning:** Scikit-learn (if used)
+### Frontend
+- HTML
+- CSS
+- JavaScript
+
+### Backend
+- Python
+- Flask
+
+### Libraries
+- Pandas
+- NumPy
+- Requests
+- BeautifulSoup4
+- Matplotlib
+- Scikit-learn *(if applicable)*
+
+### Data Source
+- Indian Stock Market APIs
+- Live Web Scraping
+
+---
 
 ## 📂 Project Structure
 
@@ -39,53 +59,91 @@ AI-Based-Investment-Advisor-and-Market-Analysis/
 └── README.md
 ```
 
+---
+
+## 💻 Platform Support
+
+This project is compatible with the following operating systems:
+
+- ✅ Windows
+- ✅ Linux
+- ✅ macOS
+
+> **Note:** `run.bat` is only for Windows users. On Linux and macOS, run the application using:
+>
+> ```bash
+> python app.py
+> ```
+
+---
+
 ## ⚙️ Installation
 
-### Clone the Repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/vamsi2821/AI-Based-Investment-Advisor-and-Market-Analysis.git
 ```
 
-### Navigate to the Project Folder
+### 2. Navigate to the Project Directory
 
 ```bash
 cd AI-Based-Investment-Advisor-and-Market-Analysis
 ```
 
-### Create Virtual Environment (Optional)
+### 3. Create a Virtual Environment (Optional)
 
 ```bash
 python -m venv .venv
 ```
 
-### Activate Virtual Environment
+### 4. Activate the Virtual Environment
 
-Windows
+**Windows**
 
 ```bash
 .venv\Scripts\activate
 ```
 
-Linux/Mac
+**Linux/macOS**
 
 ```bash
 source .venv/bin/activate
 ```
 
-### Install Dependencies
+### 5. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Run the Application
+---
+
+## ▶️ Run the Application
+
+### Windows
 
 ```bash
 python app.py
 ```
 
-Open your browser and visit:
+or
+
+```bash
+run.bat
+```
+
+### Linux/macOS
+
+```bash
+python3 app.py
+```
+
+---
+
+## 🌐 Access the Application
+
+After starting the server, open your browser and visit:
 
 ```
 http://127.0.0.1:5000
@@ -96,36 +154,24 @@ http://127.0.0.1:5000
 ## 💡 How It Works
 
 1. Fetches live Indian stock market data.
-2. Analyzes market trends and stock performance.
-3. Uses AI-based logic to evaluate investment opportunities.
-4. Provides investment suggestions based on market conditions.
-5. Displays results through an interactive web interface
-
----
-
-## 🎯 Future Enhancements
-
-- User Login & Authentication
-- Portfolio Management
-- Stock Price Prediction using Deep Learning
-- Email Alerts
-- Risk Analysis
-- News Sentiment Analysis
-- Mobile Application
+2. Analyzes stock prices and market trends.
+3. Applies AI-based logic to evaluate investment opportunities.
+4. Generates personalized investment recommendations.
+5. Displays results through an interactive Flask web interface.
 
 ---
 
 ## 📌 Requirements
 
-- Python 3.10+
+- Python 3.10 or above
 - Flask
 - Pandas
 - NumPy
-- Matplotlib
 - Requests
 - BeautifulSoup4
+- Matplotlib
 
-Install all dependencies using:
+Install all required libraries using:
 
 ```bash
 pip install -r requirements.txt
@@ -133,6 +179,16 @@ pip install -r requirements.txt
 
 ---
 
+## 🎯 Future Enhancements
+
+- 👤 User Authentication
+- 💼 Portfolio Management
+- 📈 Stock Price Prediction using Machine Learning
+- 🔔 Real-Time Stock Alerts
+- 📊 Risk Analysis
+- 📰 News Sentiment Analysis
+- ☁️ Cloud Deployment
+- 📱 Mobile Application
 
 ---
 
@@ -146,7 +202,12 @@ This project is developed for educational and learning purposes.
 
 **Vamsi Krishna Yekkanti**
 
+- 🎓 B.Tech Computer Science Engineering
+- 🏫 SRM University AP
 - GitHub: https://github.com/vamsi2821
 
-
 ---
+
+## ⭐ Support
+
+If you found this project useful, please consider giving it a **⭐ Star** on GitHub.
